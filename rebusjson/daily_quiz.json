@@ -1,69 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-11-16.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Window Pane",
-    "hint": "Window Pane",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-11-19",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-11-19.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Synchrony",
-    "hint": "Synchrony",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-11-20",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-11-20.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Too Hot to Handle",
-    "hint": "Too Hot to Handle",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-11-21",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-11-21.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "More Often than not",
-    "hint": "More Often than not",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-11-22",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-11-22.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "A cut above the rest",
-    "hint": "A cut above the rest",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-11-23",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-11-23.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "A hard pill to swallow",
-    "hint": "A hard pill to swallow",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-11-24",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-11-24.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Strike a Pose",
-    "hint": "Strike a Pose",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-11-25",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-11-25.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Swiss Cheese",
-    "hint": "Swiss Cheese",
-    "difficulty": "easy"
-  },
-  {
     "date": "2026-11-26",
     "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-11-26.png",
     "question": "Can you Guess the Puzzle?",
@@ -77,6 +13,54 @@
     "question": "Can you Guess the Puzzle?",
     "answer": "Spring Rolls",
     "hint": "Spring Rolls",
+    "difficulty": "easy"
+  },
+  {
+    "date": "2026-11-28",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-11-28.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "All over the map",
+    "hint": "All over the map",
+    "difficulty": "easy"
+  },
+  {
+    "date": "2026-11-29",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-11-29.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "Thumbs Up",
+    "hint": "Thumbs Up",
+    "difficulty": "easy"
+  },
+  {
+    "date": "2026-11-30",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-11-30.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "Long story short",
+    "hint": "Long story short",
+    "difficulty": "easy"
+  },
+  {
+    "date": "2026-12-01",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-01.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "Never Back Down",
+    "hint": "Never Back Down",
+    "difficulty": "easy"
+  },
+  {
+    "date": "2026-12-02",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-02.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "First things first",
+    "hint": "First things first",
+    "difficulty": "easy"
+  },
+  {
+    "date": "2026-12-03",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-03.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "The Birds and the Bees",
+    "hint": "The Birds and the Bees",
     "difficulty": "easy"
   }
 
