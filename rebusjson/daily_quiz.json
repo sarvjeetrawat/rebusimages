@@ -62,7 +62,32 @@
     "answer": "Left on read",
     "hint": "Left on read",
     "difficulty": "easy"
+  },
+  {
+    "date": "2026-12-15",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-15.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "miscommunication",
+    "hint": "miscommunication",
+    "difficulty": "easy"
+  },
+  {
+    "date": "2026-12-16",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-16.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "Cherry on top",
+    "hint": "Cherry on top",
+    "difficulty": "easy"
+  },
+  {
+    "date": "2026-12-17",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-17.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "Meet in the Middle",
+    "hint": "Meet in the Middle",
+    "difficulty": "easy"
   }
+
 
 
 ]
