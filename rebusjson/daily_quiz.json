@@ -1,98 +1,42 @@
 [
   {
-    "date": "2026-12-06",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-06.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Throwback",
-    "hint": "Throwback",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-12-08",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-08.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Metabolic",
-    "hint": "Metabolic",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-12-09",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-09.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Pecan Pie",
-    "hint": "Pecan Pie",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-12-10",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-10.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Symptomatic",
-    "hint": "Symptomatic",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-12-11",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-11.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Love Handles",
-    "hint": "Love Handles",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-12-12",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-12.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Spray",
-    "hint": "Spray",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-12-13",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-13.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Helmet",
-    "hint": "Helmet",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-12-14",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-14.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Left on read",
-    "hint": "Left on read",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-12-15",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-15.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "miscommunication",
-    "hint": "miscommunication",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-12-16",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-16.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Cherry on top",
-    "hint": "Cherry on top",
-    "difficulty": "easy"
-  },
-  {
-    "date": "2026-12-17",
-    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-17.png",
-    "question": "Can you Guess the Puzzle?",
-    "answer": "Meet in the Middle",
-    "hint": "Meet in the Middle",
-    "difficulty": "easy"
-  },
-  {
     "date": "2026-12-20",
     "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-20.png",
     "question": "Can you Guess the Puzzle?",
     "answer": "Cutie Pie",
     "hint": "Cutie Pie",
+    "difficulty": "easy"
+  },
+  {
+    "date": "2026-12-23",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-23.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "Three wise men",
+    "hint": "Three wise men",
+    "difficulty": "easy"
+  },
+  {
+    "date": "2026-12-24",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-24.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "Holy Night",
+    "hint": "Holy Night",
+    "difficulty": "easy"
+  },
+  {
+    "date": "2026-12-25",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-25.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "Last Christmas",
+    "hint": "Last Christmas",
+    "difficulty": "easy"
+  },
+  {
+    "date": "2026-12-26",
+    "imageUrl": "https://raw.githubusercontent.com/sarvjeetrawat/rebusimages/main/dailyimages/2026-12-26.png",
+    "question": "Can you Guess the Puzzle?",
+    "answer": "Festive Season",
+    "hint": "Festive Season",
     "difficulty": "easy"
   }
 
